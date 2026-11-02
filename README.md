@@ -12,7 +12,7 @@
 
 ---
 
-## 🦊 Про меня / About me
+##  Про меня / About me
 
 ```python
 orakul = {
@@ -37,7 +37,7 @@ That was enough.
 
 ---
 
-## 🛠️ Стек / Tech Stack
+##  Стек / Tech Stack
 
 <div align="center">
 
@@ -82,41 +82,41 @@ That was enough.
 > Hardware-level BF16 / FP8 (E5M2) execution pipeline
 > 100% deterministic checkpoint resume (no restart lottery, no silent stalls)
 
-### 👨‍🎓 [SAEP-SVD-Beyond-Eckart-Young (11.10.2026)](https://github.com/OrakulStudio/SAEP-SVD-Beyond-Eckart-Young)
+###  [SAEP-SVD-Beyond-Eckart-Young (11.10.2026)](https://github.com/OrakulStudio/SAEP-SVD-Beyond-Eckart-Young)
 [![DOI](https://img.shields.io/badge/DOI.org/10.5281/zenodo.23290969-blue.svg?style=flat&logo=doi)](https://doi.org/10.5281/zenodo.23290969)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://members.opensource.org/user/roman-nykonov)
 > We identify two root causes:   
 > Arbitrary sign flips** of singular vectors $\rightarrow$ phase misalignment across layers,
 > Substantial loss of Frobenius energy** during rank truncation.
 
-### ⚙️ [AI-Toolkit-VRAM-Engine](https://github.com/OrakulStudio/AI-Toolkit-VRAM-Engine)
+###  [AI-Toolkit-VRAM-Engine](https://github.com/OrakulStudio/AI-Toolkit-VRAM-Engine)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://members.opensource.org/user/roman-nykonov)
 > Universal asynchronous VRAM engine for Ostris AI-Toolkit.   
 > Zero-latency compute-transfer overlap with up to 11x training speedup on consumer GPUs.
 
-### ⚙️ [PyTorch CUDA Optimizer](https://github.com/OrakulStudio/ComfyUI-Viking-Engine)
+###  [PyTorch CUDA Optimizer](https://github.com/OrakulStudio/ComfyUI-Viking-Engine)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://members.opensource.org/user/roman-nykonov)
 > Патч ядра PyTorch для RTX 4090 (sm_89).  
 > Нативная генерация Flux2 2752×1536 без квантования за 5 минут.
 
-### 🔗 [ComfyUI-Orakul-SVP](https://github.com/OrakulStudio/ComfyUI-Orakul-SVP)
+###  [ComfyUI-Orakul-SVP](https://github.com/OrakulStudio/ComfyUI-Orakul-SVP)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://members.opensource.org/user/roman-nykonov)
 > Dual Export Node - PNG + 16-bit RAW TIFF из одной ноды ComfyUI.  
 > Batch support · Accumulation mode · Zero compression loss
 
-### 🔗 [ComfyUI-Orakul-3K-Resolution](https://github.com/OrakulStudio/ComfyUI-Orakul-3K-Resolution)
+###  [ComfyUI-Orakul-3K-Resolution](https://github.com/OrakulStudio/ComfyUI-Orakul-3K-Resolution)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://members.opensource.org/user/roman-nykonov)
 > Solution: Experimental selection of presets at 10 steps.  
 > Every value tested the model generates stably, without artifacts, without doubles.
 > 3K square (3072×3072) at 10 steps: → Generation time: ~3.5 minutes
 
-### 🔗 [Viking-Multi-tool-ORAKUL-SYSTEM](https://github.com/OrakulStudio/Viking-Multi-tool-ORAKUL-SYSTEM)
+###  [Viking-Multi-tool-ORAKUL-SYSTEM](https://github.com/OrakulStudio/Viking-Multi-tool-ORAKUL-SYSTEM)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://members.opensource.org/user/roman-nykonov)
 > Advanced Latent Density Controller for Diffusion Models (Flux, SDXL, SD1.5)  
 > We didn’t just add sliders. We rewrote the logic for how noise interacts with the weights at every step.
 > If you want to see the mathematics behind this process, take a look at the source code. Everything is laid out honestly there.
 
-### 🔗 [Dataset-Multitool](https://github.com/OrakulStudio/Dataset-Multitool)
+###  [Dataset-Multitool](https://github.com/OrakulStudio/Dataset-Multitool)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://members.opensource.org/user/roman-nykonov)
 > Comprehensive pipeline of 9 tools covering the entire process from raw images 
 > Caption
@@ -125,7 +125,7 @@ That was enough.
 > Dataset Manager (Dataset Manager)
 > ...
 
-### 🔗 [orakul-archivist](https://github.com/OrakulStudio/orakul-archivist)
+###  [orakul-archivist](https://github.com/OrakulStudio/orakul-archivist)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://members.opensource.org/user/roman-nykonov)
 > ORAKUL ARCHIVIST is an ultra fast console based TUI (Text User Interface) tool designed for the instant tracking of any changes additions, modifications, or deletions within large-scale projects, datasets, code repositories, and directories containing AI models.
 
@@ -135,7 +135,7 @@ That was enough.
 >### 📜 The backstory before diving into low-level architecture
 >
 >
->### 🔗 [Oracle-Project-4090](https://github.com/OrakulStudio/Oracle-Project-4090)
+>###  [Oracle-Project-4090](https://github.com/OrakulStudio/Oracle-Project-4090)
 >[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://members.opensource.org/user/roman-nykonov)
 > Orakul Project: NVIDIA P-State Unlock for AI Training
 > NVIDIA RTX 40-series GPUs (4090, 4080, etc.) boot into power-saving mode P8 and may not reach full performance during AI >training, even when showing "high clocks" in monitoring tools.
@@ -149,7 +149,7 @@ That was enough.
 
 ---
 
-## 📊 GitHub Stats
+##  GitHub Stats
 
 <div align="center">
 
@@ -167,7 +167,7 @@ That was enough.
 
 ---
 
-## 🌊 Activity
+##  Activity
 
 <div align="center">
 
@@ -181,20 +181,20 @@ That was enough.
 
 <div align="center">
 
-> 🦟 Macro Entomology · 🔗 Rusty Metal · 🌀 AI Scientific Photography  
+>  Macro Entomology ·  Rusty Metal ·  AI Scientific Photography  
 > **Adobe Stock**  3rd place · Rusty Metal Chain series
 
 </div>
 
 ---
 
-## 💬 Философия / Philosophy
+##  Философия / Philosophy
 
 [Ouroboros-Protocol](https://github.com/OrakulStudio/Ouroboros-Protocol)
 > A Novel Framework for Structured Multiversal Geometry and Inter-Universal Energy Transfer
 > Люди задавали этот вопрос в пещерах, в соборах, в камерах смертников и на вершинах гор. Что это всё такое? Зачем я здесь? Куда всё идёт...
 
-### 🌌 [Connected-Multiverse-Theory](https://github.com/OrakulStudio/Connected-Multiverse-Theory)
+### [Connected-Multiverse-Theory](https://github.com/OrakulStudio/Connected-Multiverse-Theory)
 [![DOI](https://img.shields.io/badge/DOI.org/10.5281/zenodo.22707436-blue.svg?style=flat&logo=doi)](https://doi.org/10.5281/zenodo.22707436)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://members.opensource.org/user/roman-nykonov)
 > A Novel Framework for Structured Multiversal Geometry and Inter-Universal Energy Transfer
@@ -221,6 +221,6 @@ Every iteration smarter than the last.
 ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=OrakulStudio.OrakulStudio&left_color=gray&right_color=orange)
 [![Adobe Stock](https://img.shields.io/badge/Adobe%20Stock-FF0000?style=flat-square&logo=adobe&logoColor=white)](https://stock.adobe.com)
 
-**⚡ System stable. Запах утюга стабільний. 🦊**
+**⚡ System stable. Запах утюга стабільний. **
 
 </div>
