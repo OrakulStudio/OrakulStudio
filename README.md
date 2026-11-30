@@ -18,11 +18,12 @@
 orakul = {
     "location"  : "Chernihiv, Ukraine 🇺🇦",
     "studio"    : "Orakul Studio",
-    "stack"     : ["Flux2", "ComfyUI", "PyTorch", "CUDA", "Python"],
-    "hardware"  : "RTX 4090 · i9-13900K · 128GB RAM",
-    "specialty" : "AI Image Generation — No Quantization, No Compromise",
+    "core"      : "Viking Engine (Double-Buffered Async Offload + SVD Health Monitor)",
+    "stack"     : ["PyTorch", "CUDA", "Python 3.12", "Native BF8 (E5M2) & BF16", "ComfyUI"],
+    "hardware"  : "RTX 4090 (24GB) · i9-13900K · 128GB RAM · Windows 11",
+    "specialty" : "High-Rank LoRA Training, Async Memory Management, Image & Video Pipelines",
     "stock"     : "Adobe Stock · Macro · Scientific Photography",
-    "status"    : "⚡ Working under fire. System stable.",
+    "status"    : "⚡ Active development. Pushing limits on consumer hardware.",
 }
 For most people, coding is a profession. A career. A way to make a living.
 
