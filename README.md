@@ -60,11 +60,9 @@ That was enough.
 ### [AI-Toolkit-Windows11](https://github.com/OrakulStudio/AI-Toolkit-Windows11)
 [![DOI](https://img.shields.io/badge/DOI.org/10.5281/zenodo.22700108-blue.svg?style=flat&logo=doi)](https://doi.org/10.5281/zenodo.22700108)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://members.opensource.org/user/roman-nykonov)
-> High-performance LoRA training for Flux2 on RTX 4090.   
-> Server-class speed on consumer hardware,
-> The original ai-toolkit is an excellent, flexible framework.
-> This fork takes it in one specific direction: maximum performance on RTX 4090 (Ada Lovelace, sm_89).
-> Not about making weak hardware work. About making strong hardware fly.
+> High-performance LoRA training for NVIDIA RTX 30, 40 & 50-series GPUs (8 GB to 24+ GB VRAM)  
+> Native BF8 quantization & double-buffered async layer offloading for FLUX.2
+> FLUX.3 Klein, Qwen-Image, HiDream, Z-Image & MOSS on Windows 11
 
 ### <a href="https://github.com/OrakulStudio/ai-toolkit-Ostris-bonememory"><img src="https://raw.githubusercontent.com/OrakulStudio/AI-Toolkit-Windows11/main/.github/assets/logo.jpg" height="28" align="absmiddle"><img src="https://img.shields.io/badge/build-AI_TOOLKIT_BONEMEMORY-brightgreen?style=for-the-badge&logo=%23D33847&logoColor=violet&logoSize=auto&label=OrakulStudio&labelColor=%23FFBF00&color=%233B444B&cacheSeconds=3600" height="28" align="absmiddle"></a>
 
