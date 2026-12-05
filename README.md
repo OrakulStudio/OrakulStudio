@@ -58,7 +58,7 @@ That was enough.
 ##  Проекты / Projects
 
 ### [AI-Toolkit-Windows11](https://github.com/OrakulStudio/AI-Toolkit-Windows11)
-[![DOI](https://img.shields.io/badge/DOI.org/10.5281/zenodo.22700108-blue.svg?style=flat&logo=doi)](https://doi.org/10.5281/zenodo.22700108)
+[![DOI](https://img.shields.io/badge/DOI.org/10.5281/zenodo.22700107-blue.svg?style=flat&logo=doi)](https://doi.org/10.5281/zenodo.22700107)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://members.opensource.org/user/roman-nykonov)
 > High-performance LoRA training for NVIDIA RTX 30, 40 & 50-series GPUs (8 GB to 24+ GB VRAM)  
 > Native BF8 quantization & double-buffered async layer offloading for FLUX.2
